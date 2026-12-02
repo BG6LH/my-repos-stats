@@ -1,7 +1,25 @@
 [
   {
+    "path": "/BG6LH/dxcc-json",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/BG6LH/dxcc-json/blob/main/Prefix Cross References.md",
+    "title": "/blob/main/Prefix Cross References.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/BG6LH/dxcc-json/blob/main/README.zh-CN.md",
     "title": "/blob/main/README.zh-CN.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/BG6LH/dxcc-json/blob/main/dxcc_current_2022.json",
+    "title": "/blob/main/dxcc_current_2022.json",
     "count": 1,
     "uniques": 1
   },
