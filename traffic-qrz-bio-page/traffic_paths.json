@@ -2,24 +2,30 @@
   {
     "path": "/BG6LH/qrz-bio-page",
     "title": "Overview",
-    "count": 2,
-    "uniques": 2
+    "count": 6,
+    "uniques": 3
   },
   {
     "path": "/BG6LH/qrz-bio-page/blob/main/bio.simulator.html",
     "title": "/blob/main/bio.simulator.html",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/BG6LH/qrz-bio-page/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/BG6LH/qrz-bio-page/blob/main/bio.snippet.html",
+    "title": "/blob/main/bio.snippet.html",
     "count": 1,
     "uniques": 1
   },
   {
     "path": "/BG6LH/qrz-bio-page/blob/main/prompt-reference/QRZ-Biography-Page-Fundamentals.md",
     "title": "/blob/main/prompt-reference/QRZ-Biography-Page-Fundamentals.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/BG6LH/qrz-bio-page/issues",
-    "title": "/issues",
     "count": 1,
     "uniques": 1
   },
