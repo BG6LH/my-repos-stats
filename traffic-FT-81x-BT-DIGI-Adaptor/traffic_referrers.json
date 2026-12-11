@@ -5,24 +5,19 @@
     "uniques": 3
   },
   {
-    "referrer": "Bing",
-    "count": 3,
-    "uniques": 3
-  },
-  {
     "referrer": "Google",
     "count": 3,
     "uniques": 3
   },
   {
     "referrer": "github.com",
-    "count": 2,
-    "uniques": 2
+    "count": 3,
+    "uniques": 3
   },
   {
-    "referrer": "groups.io",
-    "count": 1,
-    "uniques": 1
+    "referrer": "Bing",
+    "count": 2,
+    "uniques": 2
   },
   {
     "referrer": "qrper.com",
