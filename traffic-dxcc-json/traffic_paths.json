@@ -2,7 +2,7 @@
   {
     "path": "/BG6LH/dxcc-json",
     "title": "Overview",
-    "count": 3,
+    "count": 4,
     "uniques": 3
   },
   {
@@ -26,12 +26,6 @@
   {
     "path": "/BG6LH/dxcc-json/commits/main/README.md",
     "title": "/commits/main/README.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/BG6LH/dxcc-json/tree/main/txt",
-    "title": "/tree/main/txt",
     "count": 1,
     "uniques": 1
   }
