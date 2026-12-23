@@ -1,15 +1,15 @@
 [
   {
-    "path": "/BG6LH/FT-81x-BT-DIGI-Adaptor/tree/main",
-    "title": "/tree/main",
-    "count": 22,
-    "uniques": 6
-  },
-  {
     "path": "/BG6LH/FT-81x-BT-DIGI-Adaptor",
     "title": "Overview",
-    "count": 20,
-    "uniques": 17
+    "count": 19,
+    "uniques": 16
+  },
+  {
+    "path": "/BG6LH/FT-81x-BT-DIGI-Adaptor/tree/main",
+    "title": "/tree/main",
+    "count": 17,
+    "uniques": 7
   },
   {
     "path": "/BG6LH/FT-81x-BT-DIGI-Adaptor/blob/main/README.md",
@@ -30,12 +30,6 @@
     "uniques": 4
   },
   {
-    "path": "/BG6LH/FT-81x-BT-DIGI-Adaptor/tree/main/bom",
-    "title": "/tree/main/bom",
-    "count": 4,
-    "uniques": 3
-  },
-  {
     "path": "/BG6LH/FT-81x-BT-DIGI-Adaptor/blob/main/pics/FT-81x-BT-DIGI-Adaptor-SCH.png",
     "title": "/blob/main/pics/FT-81x-BT-DIGI-Adaptor-SCH.png",
     "count": 4,
@@ -48,15 +42,21 @@
     "uniques": 1
   },
   {
-    "path": "/BG6LH/FT-81x-BT-DIGI-Adaptor/blob/main/pics/FT-81x-BT-DIGI-Adaptor-PIC.png",
-    "title": "/blob/main/pics/FT-81x-BT-DIGI-Adaptor-PIC.png",
+    "path": "/BG6LH/FT-81x-BT-DIGI-Adaptor/tree/main/bom",
+    "title": "/tree/main/bom",
     "count": 3,
-    "uniques": 3
+    "uniques": 2
   },
   {
     "path": "/BG6LH/FT-81x-BT-DIGI-Adaptor/blob/main/pics/FT-81x-BT-DIGI-Adaptor-3D.png",
     "title": "/blob/main/pics/FT-81x-BT-DIGI-Adaptor-3D.png",
     "count": 3,
     "uniques": 1
+  },
+  {
+    "path": "/BG6LH/FT-81x-BT-DIGI-Adaptor/blob/main/pics/FT-81x-BT-DIGI-Adaptor-PIC.png",
+    "title": "/blob/main/pics/FT-81x-BT-DIGI-Adaptor-PIC.png",
+    "count": 2,
+    "uniques": 2
   }
 ]
